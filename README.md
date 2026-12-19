@@ -109,6 +109,15 @@ $$H = J\,\sigma_x^{(1)}\sigma_x^{(2)} - \frac{\omega_B}{2}\sigma_z^{(B)} + g\lef
 
 ![Experiment 5: Broken Symmetry vs. Bath Memory](figures/05_symmetry_vs_memory.png)
 
+### Experiment 6: Scalable Many-Body Tubulin Chain (Sparse Liouvillian + Arnoldi–Krylov)
+
+Extends the dense 2/3-qubit RK4 benchmarks to $N \in \{2, 4, 6\}$ interacting tubulins ($d = 2^N$, Liouvillian dimension $d^2 \le 4096$) using `scipy.sparse` CSR superoperators and a first-principles Arnoldi–Krylov subspace propagator ($m_{\mathrm{Krylov}} \le 16$). Under an $S_z$-conserving XY chain with correlated dephasing ($c = 0.95$), the $|\mathrm{GHZ}_N\rangle$ state exhibits quadratic superdecoherence,
+
+$$\Gamma_{\mathcal{P}}^{\mathrm{GHZ}}(0) = 2\gamma\left[c N^2 + (1 - c)N\right],$$
+
+whereas the dimer-singlet chain $|\Psi^-\rangle^{\otimes N/2}$ inside the $S_z = 0$ DFS cancels collective dephasing identically and leaks only linearly as $\Gamma_{\mathcal{P}}^{\mathrm{DFS}}(0) = 2\gamma(1 - c)N$. The resulting DFS protection advantage diverges linearly with chain length (**39×** at $N = 2$, **77×** at $N = 4$, **115×** at $N = 6$), while Arnoldi–Krylov reproduces exact analytical GHZ trajectories and preserves $\operatorname{Tr}(\rho) = 1$.
+
+![Experiment 6: Scalable Many-Body Tubulin Chain](figures/06_scalable_chain_krylov.png)
 ---
 
 ## Summary of Quantitative Findings
@@ -120,7 +129,7 @@ $$H = J\,\sigma_x^{(1)}\sigma_x^{(2)} - \frac{\omega_B}{2}\sigma_z^{(B)} + g\lef
 | **3. Structured Bath** | $\kappa/g = 0.3$ vs. $4.0$ (EP2) | $\mathcal{N}_C = 2.22$ ($\bar{n}_{\mathrm{th}}=0$) $\rightarrow 0.09$ ($\bar{n}_{\mathrm{th}}=1.5$); EP2 $= 0.000$ | Non-Markovian revivals survive in UV modes but collapse in thermal baths |
 | **4. Debye Screening** | $310\ \mathrm{K}$, $\lambda_D = 0.78\ \mathrm{nm}$, $a = 1\ \mathrm{nm}$ | Break-even $D = 36.6\ \mathrm{nm}$ ($p=1$) / $20.0\ \mathrm{nm}$ ($p=2$) | Passive ion exclusion cannot plausibly close the gap within $25\ \mathrm{nm}$ MT scale |
 | **5. Thermal RTN ($8\times 8$)** | $\delta = 0.5$, $gt \in [0, 10]$ | Valley $\kappa/g = 1.00$ ($\langle F\rangle = 0.540$); Fast $\kappa/g = 15$: $F(10) = 0.637$ | Both slow memory and fast motional narrowing outperform resonant noise |
-
+| **6. Many-Body Chain (Krylov)** | $N \in \{2, 4, 6\}$, $c = 0.95$ ($d^2 \le 4096$) | $\Gamma_{\mathcal{P}}(0)$ ratio: $39\times \rightarrow 77\times \rightarrow 115\times$ | $O(N^2)$ GHZ superdecoherence vs. $O(N)$ DFS leakage |
 ---
 
 ## Quick Start & Reproducibility
