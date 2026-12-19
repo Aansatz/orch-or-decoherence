@@ -77,8 +77,8 @@ Models a tubulin qubit coupled via Jaynes–Cummings interaction $H = g(\sigma_+
 
 $$\dot{\rho} = -i[H, \rho] + \kappa(\bar{n}_{\mathrm{th}} + 1)\,\mathcal{D}[I_2 \otimes a]\rho + \kappa\bar{n}_{\mathrm{th}}\,\mathcal{D}[I_2 \otimes a^\dagger]\rho$$
 
-* **Exact Exceptional Point (EP2):** In the single-excitation zero-temperature manifold, eigenvalues transition from oscillatory to overdamped at $\sqrt{g^2 - \kappa^2/16} = 0 \Rightarrow \mathbf{\kappa/g = 4.0}$, where BLP-type coherence backflow $\mathcal{N}_C = \int_{\dot{C}>0} \dot{C}(t)\,dt$ vanishes identically ($\mathcal{N}_C = 0.000$).
-* **UV vs. Thermal Modes:** High-frequency optical/UV excitations (e.g., tryptophan $\pi$-electron networks, $\hbar\omega \gg k_B T \Rightarrow \bar{n}_{\mathrm{th}} \approx 0$) sustain strong non-Markovian coherence revivals at $\kappa/g = 0.3$ ($\mathcal{N}_C = 2.22$). Introducing finite thermal bath occupation rapidly suppresses revivals: $\bar{n}_{\mathrm{th}} = 0.5 \Rightarrow \mathcal{N}_C = 0.53$; $\bar{n}_{\mathrm{th}} = 1.5 \Rightarrow \mathcal{N}_C = 0.09$.
+* **Exact Exceptional Point (EP2):** In the single-excitation zero-temperature manifold, eigenvalues transition from oscillatory to overdamped at $\sqrt{g^2 - \kappa^2/16} = 0 \Rightarrow \mathbf{\kappa/g = 4.0}$, where BLP-type coherence backflow BLP coherence backflow vanishes identically ($\mathcal{N}_C = 0.000$).
+* **UV vs. Thermal Modes:** High-frequency optical/UV excitations (e.g., tryptophan $\pi$-electron networks, $\hbar\omega \gg k_B T \Rightarrow \bar{n}_{\mathrm{th}} \approx 0$) sustain strong non-Markovian coherence revivals at $\kappa/g = 0.3$ ($\mathcal{N}_C = 2.22$). Introducing finite thermal bath occupation rapidly suppresses revivals: n_th = 0.5 -> N_C = 0.53; n_th = 1.5 -> N_C = 0.09.
 
 ![Experiment 3: Non-Markovian Pseudomode Bath](figures/03_nonmarkovian_pseudomode.png)
 
