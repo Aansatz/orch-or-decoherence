@@ -116,7 +116,7 @@ $$H = J\,\sigma_x^{(1)}\sigma_x^{(2)} - \frac{\omega_B}{2}\sigma_z^{(B)} + g\lef
 | Experiment | Regime / Test Condition | Key Quantitative Metric | Physical Takeaway |
 | :--- | :--- | :--- | :--- |
 | **1. Phase Diagram** | XENONnT $R_0 = 4.5\ \text{Å}$, $N \in [1, 10^{12}]$ | $\log_{10}(\tau_{\mathrm{dec}}/\tau_{\mathrm{OR}}) \le -21$ ($\alpha=1$), $-38$ ($\alpha=2$) | Experimental $R_0$ bounds eliminate nuclear-scale $E_G$ enhancement |
-| **2. Tubulin Pair** | $c = 0.95$, $\omega t = 5.0$ | $|\Phi^+\rangle: F_{\mathrm{int}}=0.51,\ \mathcal{C}=0.01$ vs. $|\Psi^-\rangle: F_{\mathrm{int}}=0.80,\ \mathcal{C}=0.61$ | Spatial noise correlation creates a sharp DFS vs. superdecoherence split |
+| **2. Tubulin Pair** | $c = 0.95, \omega t = 5.0$ | $\Phi^+: F_{\mathrm{int}}=0.51, \mathcal{C}=0.01$ vs. $\Psi^-: F_{\mathrm{int}}=0.80, \mathcal{C}=0.61$ | DFS preserves singlet entanglement |
 | **3. Structured Bath** | $\kappa/g = 0.3$ vs. $4.0$ (EP2) | $\mathcal{N}_C = 2.22$ ($\bar{n}_{\mathrm{th}}=0$) $\to 0.09$ ($\bar{n}_{\mathrm{th}}=1.5$); EP2 $= 0.000$ | Non-Markovian revivals survive in UV modes but collapse in thermal baths |
 | **4. Debye Screening** | $310\ \mathrm{K}$, $\lambda_D = 0.78\ \mathrm{nm}$, $a = 1\ \mathrm{nm}$ | Break-even $D = 36.6\ \mathrm{nm}$ ($p=1$) / $20.0\ \mathrm{nm}$ ($p=2$) | Passive ion exclusion cannot plausibly close the gap within $25\ \mathrm{nm}$ MT scale |
 | **5. Thermal RTN ($8\times 8$)** | $\delta = 0.5$, $gt \in [0, 10]$ | Valley $\kappa/g = 1.00$ ($\langle F\rangle = 0.540$); Fast $\kappa/g = 15$: $F(10) = 0.637$ | Both slow memory and fast motional narrowing outperform resonant noise |
