@@ -77,8 +77,8 @@ Models a tubulin qubit coupled via Jaynes–Cummings interaction $H = g(\sigma_+
 
 $$\dot{\rho} = -i[H, \rho] + \kappa(\bar{n}_{\mathrm{th}} + 1)\,\mathcal{D}[I_2 \otimes a]\rho + \kappa\bar{n}_{\mathrm{th}}\,\mathcal{D}[I_2 \otimes a^\dagger]\rho$$
 
-* **Exact Exceptional Point (EP2):** In the single-excitation zero-temperature manifold, eigenvalues transition from oscillatory to overdamped at $\sqrt{g^2 - \kappa^2/16} = 0 \Rightarrow \mathbf{\kappa/g = 4.0}$, where BLP-type coherence backflow BLP coherence backflow vanishes identically ($\mathcal{N}_C = 0.000$).
-* **UV vs. Thermal Modes:** High-frequency optical/UV excitations (e.g., tryptophan $\pi$-electron networks, $\hbar\omega \gg k_B T \Rightarrow \bar{n}_{\mathrm{th}} \approx 0$) sustain strong non-Markovian coherence revivals at $\kappa/g = 0.3$ ($\mathcal{N}_C = 2.22$). Introducing finite thermal bath occupation rapidly suppresses revivals: n_th = 0.5 -> N_C = 0.53; n_th = 1.5 -> N_C = 0.09.
+* **Exact Exceptional Point (EP2):** In the single-excitation zero-temperature manifold, eigenvalues transition from oscillatory to overdamped at $\sqrt{g^2 - \kappa^2/16} = 0 \rightarrow \mathbf{\kappa/g = 4.0}$, where BLP-type coherence backflow BLP coherence backflow vanishes identically ($\mathcal{N}_C = 0.000$).
+* **UV vs. Thermal Modes:** High-frequency optical/UV excitations (e.g., tryptophan $\pi$-electron networks, $\hbar\omega \gg k_B T \rightarrow \bar{n}_{\mathrm{th}} \approx 0$) sustain strong non-Markovian coherence revivals at $\kappa/g = 0.3$ ($\mathcal{N}_C = 2.22$). Introducing finite thermal bath occupation rapidly suppresses revivals: n_th = 0.5 -> N_C = 0.53; n_th = 1.5 -> N_C = 0.09.
 
 ![Experiment 3: Non-Markovian Pseudomode Bath](figures/03_nonmarkovian_pseudomode.png)
 
@@ -116,8 +116,8 @@ $$H = J\,\sigma_x^{(1)}\sigma_x^{(2)} - \frac{\omega_B}{2}\sigma_z^{(B)} + g\lef
 | Experiment | Regime / Test Condition | Key Quantitative Metric | Physical Takeaway |
 | :--- | :--- | :--- | :--- |
 | **1. Phase Diagram** | XENONnT $R_0 = 4.5\ \text{Å}$, $N \in [1, 10^{12}]$ | $\log_{10}(\tau_{\mathrm{dec}}/\tau_{\mathrm{OR}}) \le -21$ ($\alpha=1$), $-38$ ($\alpha=2$) | Experimental $R_0$ bounds eliminate nuclear-scale $E_G$ enhancement |
-| **2. Tubulin Pair** | $c = 0.95, \omega t = 5.0$ | $\Phi^+: F_{\mathrm{int}}=0.51, \mathcal{C}=0.01$ vs. $\Psi^-: F_{\mathrm{int}}=0.80, \mathcal{C}=0.61$ | DFS preserves singlet entanglement |
-| **3. Structured Bath** | $\kappa/g = 0.3$ vs. $4.0$ (EP2) | $\mathcal{N}_C = 2.22$ ($\bar{n}_{\mathrm{th}}=0$) $\to 0.09$ ($\bar{n}_{\mathrm{th}}=1.5$); EP2 $= 0.000$ | Non-Markovian revivals survive in UV modes but collapse in thermal baths |
+| **2. Tubulin Pair** | $c = 0.95,\ \omega t = 5.0$ | $\Phi^+: F_{\mathrm{int}}=0.51,\ \mathcal{C}=0.01$ vs. $\Psi^-: F_{\mathrm{int}}=0.80,\ \mathcal{C}=0.61$ | DFS preserves singlet entanglement |
+| **3. Structured Bath** | $\kappa/g = 0.3$ vs. $4.0$ (EP2) | $\mathcal{N}_C = 2.22$ ($\bar{n}_{\mathrm{th}}=0$) $\rightarrow 0.09$ ($\bar{n}_{\mathrm{th}}=1.5$); EP2 $= 0.000$ | Non-Markovian revivals survive in UV modes but collapse in thermal baths |
 | **4. Debye Screening** | $310\ \mathrm{K}$, $\lambda_D = 0.78\ \mathrm{nm}$, $a = 1\ \mathrm{nm}$ | Break-even $D = 36.6\ \mathrm{nm}$ ($p=1$) / $20.0\ \mathrm{nm}$ ($p=2$) | Passive ion exclusion cannot plausibly close the gap within $25\ \mathrm{nm}$ MT scale |
 | **5. Thermal RTN ($8\times 8$)** | $\delta = 0.5$, $gt \in [0, 10]$ | Valley $\kappa/g = 1.00$ ($\langle F\rangle = 0.540$); Fast $\kappa/g = 15$: $F(10) = 0.637$ | Both slow memory and fast motional narrowing outperform resonant noise |
 
