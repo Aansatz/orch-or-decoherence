@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or numerical benchmark in your research, please cite it as below."
+type: software
+title: "Orch-OR vs. Decoherence: Open Quantum Systems Simulations"
+authors:
+  - family-names: "Ateş"
+    given-names: "Mehmet Cem"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/Aansatz/orch-or-decoherence"
+keywords:
+  - quantum-mechanics
+  - decoherence
+  - diosi-penrose
+  - orch-or
+  - quantum-gravity
